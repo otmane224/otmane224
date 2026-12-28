@@ -1,0 +1,108 @@
+{
+  "project_info": {
+    "project_number": "434499453757",
+    "project_id": "gen-lang-client-0655708865",
+    "storage_bucket": "gen-lang-client-0655708865.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434499453757:android:d903b5bfedd18e0d2efb54",
+        "android_client_info": {
+          "package_name": "com.aistudio.cartamaroc.mzklqr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "434499453757-98svdea4mesobr784ghb7p5rdr1uk60f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.cartamaroc.mzklqr",
+            "certificate_hash": "2cba6e8d64c9408eb37534e9dc4ad20b6707ae03"
+          }
+        },
+        {
+          "client_id": "434499453757-blcutqcorphikdv0pjh67kqh7a828qlh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.cartamaroc.mzklqr",
+            "certificate_hash": "96605e3e994f5ee7792e23b47fd895acc9f01662"
+          }
+        },
+        {
+          "client_id": "434499453757-e1u95sn7m8d7fh79f6bl2r9aeu9fv5tj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.cartamaroc.mzklqr",
+            "certificate_hash": "1d50ebaec12151293e167e874254076112df7f10"
+          }
+        },
+        {
+          "client_id": "434499453757-pga9ho88gg1lnpbsj4h77c1mucniteef.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.cartamaroc.mzklqr",
+            "certificate_hash": "71fb30ae7bd367da894522c67927fdc2542a3f30"
+          }
+        },
+        {
+          "client_id": "434499453757-1k44chrjskcech9n3mfb3i7unq644gce.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6DtQ0cpqBbLS8JHzP2mqPKAZUwe33F-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "434499453757-1k44chrjskcech9n3mfb3i7unq644gce.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:434499453757:android:da73263a3c41e3132efb54",
+        "android_client_info": {
+          "package_name": "com.aistudio.cartamaroc.rzvbji"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "434499453757-ds42rhhi9p05u823mdeisfh40ajsccki.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.cartamaroc.rzvbji",
+            "certificate_hash": "0b83fe2d4871c03b6babee1ea5b4c830867aee5f"
+          }
+        },
+        {
+          "client_id": "434499453757-1k44chrjskcech9n3mfb3i7unq644gce.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6DtQ0cpqBbLS8JHzP2mqPKAZUwe33F-A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "434499453757-1k44chrjskcech9n3mfb3i7unq644gce.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
