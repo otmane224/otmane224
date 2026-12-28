@@ -1,0 +1,151 @@
+{
+  "entities": {
+    "PlayerProfile": {
+      "title": "PlayerProfile",
+      "description": "Public player profile and competitive statistics (no PII).",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "preferredCity": { "type": "string" },
+        "rating": { "type": "integer" },
+        "wins": { "type": "integer" },
+        "losses": { "type": "integer" },
+        "draws": { "type": "integer" },
+        "totalMatches": { "type": "integer" },
+        "rondaWins": { "type": "integer" },
+        "chkobaWins": { "type": "integer" },
+        "ramiWins": { "type": "integer" },
+        "winStreak": { "type": "integer" },
+        "bestStreak": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "displayName", "rating", "wins", "losses", "draws", "totalMatches", "rondaWins", "chkobaWins", "ramiWins", "winStreak", "bestStreak", "createdAt", "updatedAt"]
+    },
+    "PlayerPrivateAccount": {
+      "title": "PlayerPrivateAccount",
+      "description": "Strictly owner-only PII and device preferences.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "email": { "type": "string" },
+        "soundEnabled": { "type": "boolean" },
+        "hapticsEnabled": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "soundEnabled", "hapticsEnabled", "createdAt", "updatedAt"]
+    },
+    "MatchRecord": {
+      "title": "MatchRecord",
+      "description": "Individual match history record scoped under the player.",
+      "type": "object",
+      "properties": {
+        "gameType": { "type": "string", "enum": ["RONDA", "CHKOBA", "RAMI"] },
+        "mode": { "type": "string", "enum": ["AI_EASY", "AI_MEDIUM", "AI_HARD", "ONLINE"] },
+        "opponentName": { "type": "string" },
+        "playerScore": { "type": "integer" },
+        "opponentScore": { "type": "integer" },
+        "result": { "type": "string", "enum": ["WIN", "LOSS", "DRAW"] },
+        "ratingDelta": { "type": "integer" },
+        "roomId": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" }
+      },
+      "required": ["gameType", "mode", "opponentName", "playerScore", "opponentScore", "result", "ratingDelta", "createdAt"]
+    },
+    "GameRoom": {
+      "title": "GameRoom",
+      "description": "Real-time online multiplayer card game room (document ID equals roomCode).",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string" },
+        "gameType": { "type": "string", "enum": ["RONDA", "CHKOBA", "RAMI"] },
+        "hostId": { "type": "string" },
+        "hostName": { "type": "string" },
+        "guestId": { "type": "string" },
+        "guestName": { "type": "string" },
+        "memberUids": { "type": "array" },
+        "visibility": { "type": "string", "enum": ["PUBLIC", "PRIVATE"] },
+        "status": { "type": "string", "enum": ["WAITING", "PLAYING", "FINISHED", "CANCELLED"] },
+        "targetScore": { "type": "integer" },
+        "rulesSummary": { "type": "string" },
+        "rulesConfig": { "type": "object" },
+        "gameStateMap": { "type": "object" },
+        "turnUserId": { "type": "string" },
+        "winnerUserId": { "type": "string" },
+        "hostScore": { "type": "integer" },
+        "guestScore": { "type": "integer" },
+        "moveNumber": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" }
+      },
+      "required": ["roomCode", "gameType", "hostId", "hostName", "memberUids", "visibility", "status", "targetScore", "rulesSummary", "rulesConfig", "turnUserId", "hostScore", "guestScore", "moveNumber", "createdAt", "updatedAt"]
+    },
+    "Invitation": {
+      "title": "Invitation",
+      "description": "Direct challenge or room invitation between two players.",
+      "type": "object",
+      "properties": {
+        "senderId": { "type": "string" },
+        "senderName": { "type": "string" },
+        "recipientId": { "type": "string" },
+        "recipientName": { "type": "string" },
+        "roomId": { "type": "string" },
+        "roomCode": { "type": "string" },
+        "gameType": { "type": "string", "enum": ["RONDA", "CHKOBA", "RAMI"] },
+        "status": { "type": "string", "enum": ["PENDING", "ACCEPTED", "DECLINED", "EXPIRED"] },
+        "message": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" }
+      },
+      "required": ["senderId", "senderName", "recipientId", "recipientName", "roomId", "roomCode", "gameType", "status", "createdAt", "updatedAt"]
+    },
+    "LeaderboardEntry": {
+      "title": "LeaderboardEntry",
+      "description": "Public competitive ranking snapshot (no PII).",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "displayName": { "type": "string" },
+        "city": { "type": "string" },
+        "rating": { "type": "integer" },
+        "wins": { "type": "integer" },
+        "losses": { "type": "integer" },
+        "totalMatches": { "type": "integer" },
+        "rondaWins": { "type": "integer" },
+        "chkobaWins": { "type": "integer" },
+        "ramiWins": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Client submits FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "displayName", "rating", "wins", "losses", "totalMatches", "rondaWins", "chkobaWins", "ramiWins", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/players/{userId}": {
+      "schema": { "$ref": "#/entities/PlayerProfile" },
+      "description": "Public player profile and game stats."
+    },
+    "/players/{userId}/private/account": {
+      "schema": { "$ref": "#/entities/PlayerPrivateAccount" },
+      "description": "Strictly owner-only PII and preferences."
+    },
+    "/players/{userId}/matches/{matchId}": {
+      "schema": { "$ref": "#/entities/MatchRecord" },
+      "description": "Owner-scoped match history subcollection."
+    },
+    "/rooms/{roomId}": {
+      "schema": { "$ref": "#/entities/GameRoom" },
+      "description": "Online multiplayer game rooms keyed by roomCode."
+    },
+    "/invitations/{invitationId}": {
+      "schema": { "$ref": "#/entities/Invitation" },
+      "description": "Direct friend challenges and private room invites."
+    },
+    "/leaderboard/{entryId}": {
+      "schema": { "$ref": "#/entities/LeaderboardEntry" },
+      "description": "Public competitive leaderboard entries keyed by userId."
+    }
+  }
+}

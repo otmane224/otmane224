@@ -1,0 +1,8 @@
+{
+  "name": "Remix CARTA MAROC",
+  "description": "منصة ألعاب الورق المغربية: الروندا، الشكوبا والرامي مع ذكاء اصطناعي متعدد المستويات ولعب جماعي عبر الإنترنت وغرف خاصة وتصنيف مباشر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
